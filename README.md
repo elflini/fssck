@@ -36,16 +36,6 @@ remotes::install_github(
 library(fssck)
 ```
 
-To install a specific GitHub release or tag:
-
-```r
-remotes::install_github(
-  "elflini/fssck@v1.0",
-  dependencies = TRUE,
-  upgrade = "never"
-)
-```
-
 ## Main workflow
 
 The API separates model selection and fitting, prediction, and plotting:
@@ -353,26 +343,7 @@ Function documentation is available on the package website under **Reference**:
 - Plotting methods
 - [`sim2_example`](https://elflini.github.io/fssck/reference/sim2_example.html)
 
-## Local development and testing
 
-Development and testing are intended to be performed locally before pushing a release to GitHub.
-
-```r
-if (!requireNamespace("devtools", quietly = TRUE)) {
-  install.packages("devtools", repos = "https://cloud.r-project.org")
-}
-
-devtools::load_all()
-devtools::test()
-devtools::check()
-```
-
-A source-package check can also be performed from a terminal:
-
-```text
-R CMD build .
-R CMD check fssck_1.0.tar.gz
-```
 
 ## Author
 
