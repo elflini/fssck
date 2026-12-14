@@ -14,15 +14,21 @@ navbar:
       aria-label: GitHub repository
 
 reference:
+  - title: Package overview
+    contents:
+      - fssck-package
+
   - title: Structural-change-guided modelling
     contents:
       - scgks
       - fssck
+
   - title: Extrapolation, prediction, and plotting
     contents:
       - extrap
       - predict.fssck_model
       - plot.fssck_model
+
   - title: Example data
     contents:
       - sim2_example
