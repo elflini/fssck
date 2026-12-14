@@ -1,0 +1,162 @@
+/* Cayman-inspired home page for fssck while retaining pkgdown reference pages. */
+:root {
+  --fssck-cayman-blue: #155799;
+  --fssck-cayman-green: #159957;
+  --fssck-text: #606c71;
+  --fssck-border: #dce6ea;
+}
+
+/* Hide the regular pkgdown navbar on the home page only. */
+body.template-home nav.navbar,
+body:has(.container.template-home) nav.navbar {
+  display: none !important;
+}
+
+/* Use the full content width and remove the pkgdown home sidebar. */
+.container.template-home {
+  max-width: 64rem;
+  padding-top: 0;
+}
+
+.container.template-home > .row > main,
+.container.template-home main {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.container.template-home > .row > aside,
+.container.template-home aside {
+  display: none !important;
+}
+
+/* Full-width Cayman-style project header. */
+.fssck-hero {
+  box-sizing: border-box;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+  margin-top: 0;
+  padding: 4.2rem 1.5rem 5rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, var(--fssck-cayman-blue), var(--fssck-cayman-green));
+}
+
+.fssck-hero-inner {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.fssck-hero h1 {
+  margin: 0;
+  color: #fff !important;
+  border: 0;
+  font-size: clamp(2.6rem, 6vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.fssck-hero-subtitle {
+  margin: 1.55rem auto 2.25rem;
+  color: rgba(255,255,255,0.78) !important;
+  font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+  font-weight: 400;
+}
+
+.fssck-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.fssck-hero-button,
+.fssck-hero-button:visited {
+  display: inline-block;
+  min-width: 9.5rem;
+  padding: 0.72rem 1.1rem;
+  border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 0.3rem;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.9) !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.fssck-hero-button:hover,
+.fssck-hero-button:focus {
+  color: #fff !important;
+  background: rgba(255,255,255,0.18);
+  border-color: rgba(255,255,255,0.48);
+}
+
+/* Cayman-like content typography on the home page. */
+.container.template-home main {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+  color: var(--fssck-text);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.container.template-home main > h1,
+.container.template-home main > h2,
+.container.template-home main > h3 {
+  color: var(--fssck-cayman-green);
+  font-weight: 400;
+}
+
+.container.template-home main > h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.container.template-home main > h2 {
+  margin-top: 2rem;
+  font-size: 1.55rem;
+}
+
+.container.template-home main > h3 {
+  margin-top: 1.6rem;
+  font-size: 1.2rem;
+}
+
+.container.template-home main blockquote {
+  margin: 1.4rem 0;
+  padding: 0.15rem 1rem;
+  border-left: 4px solid var(--fssck-border);
+  color: #819198;
+  background: transparent;
+}
+
+.container.template-home main pre {
+  border: 1px solid #dce6ea;
+  border-radius: 0.3rem;
+}
+
+/* Keep reference/news pages recognisably pkgdown, but use the same accent colour. */
+a {
+  color: #1e6bb8;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--fssck-cayman-green);
+}
+
+@media (max-width: 640px) {
+  .fssck-hero {
+    padding: 3rem 1rem 3.5rem;
+  }
+  .fssck-hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  .fssck-hero-button {
+    width: min(18rem, 88vw);
+  }
+}

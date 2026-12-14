@@ -2,6 +2,11 @@ url: https://elflini.github.io/fssck/
 
 template:
   bootstrap: 5
+  bslib:
+    primary: "#159957"
+    link-color: "#1e6bb8"
+  params:
+    ganalytics: null
 
 navbar:
   structure:
@@ -17,18 +22,15 @@ reference:
   - title: Package overview
     contents:
       - fssck-package
-
   - title: Structural-change-guided modelling
     contents:
       - scgks
       - fssck
-
   - title: Extrapolation, prediction, and plotting
     contents:
       - extrap
       - predict.fssck_model
       - plot.fssck_model
-
   - title: Example data
     contents:
       - sim2_example

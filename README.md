@@ -1,11 +1,26 @@
+<div class="fssck-hero">
+  <div class="fssck-hero-inner">
+    <h1>fssck</h1>
+    <p class="fssck-hero-subtitle">Structural-change-guided Survival Extrapolation</p>
+    <div class="fssck-hero-actions">
+      <a class="fssck-hero-button" href="https://github.com/elflini/fssck">View on GitHub</a>
+      <a class="fssck-hero-button" href="https://github.com/elflini/fssck/zipball/main">Download .zip</a>
+      <a class="fssck-hero-button" href="https://github.com/elflini/fssck/tarball/main">Download .tar.gz</a>
+    </div>
+  </div>
+</div>
+
 # fssck
 
-**fssck** provides structural-change-guided knot selection and a unified workflow for long-term survival extrapolation with parametric models, conventional Royston-Parmar splines, and structural-change-guided Royston-Parmar splines.
+**Structural-change-guided Survival Extrapolation**
 
-**Version:** 1.0  
-**Author:** Jin Hyun Nam  
-**GitHub:** [elflini/fssck](https://github.com/elflini/fssck)  
-**Website:** [https://elflini.github.io/fssck/](https://elflini.github.io/fssck/)
+Jin Hyun Nam
+
+**fssck** is an R package for structural-change-guided knot selection and long-term survival extrapolation. It provides a unified workflow for parametric survival models, conventional Royston-Parmar splines, and structural-change-guided Royston-Parmar splines, with model fitting, prediction, confidence intervals, and Kaplan-Meier-based visualization.
+
+The package separates model fitting from extrapolation: `fssck()` and `extrap()` fit models, `predict()` generates fitted or extrapolated survival estimates to a user-specified horizon, and `plot()` visualizes those predictions with the observed Kaplan-Meier curve and confidence interval.
+
+> Structural changes in the observed survival trajectory are used to guide spline-knot placement while preserving a standard model-fitting, prediction, and plotting workflow.
 
 ## Installation from GitHub
 
