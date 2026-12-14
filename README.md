@@ -4,7 +4,8 @@
 
 **Version:** 1.0  
 **Author:** Jin Hyun Nam  
-**GitHub:** [elflini/fssck](https://github.com/elflini/fssck)
+**GitHub:** [elflini/fssck](https://github.com/elflini/fssck)  
+**Website:** [https://elflini.github.io/fssck/](https://elflini.github.io/fssck/)
 
 ## Installation from GitHub
 
@@ -32,6 +33,25 @@ remotes::install_github(
   dependencies = TRUE,
   upgrade = "never"
 )
+```
+
+
+## Package website
+
+The package website is built with `pkgdown` and deployed automatically with GitHub Actions. The public site is:
+
+<https://elflini.github.io/fssck/>
+
+For the initial repository setup, GitHub Pages should be configured under **Settings > Pages > Build and deployment** with **Source: GitHub Actions**. After the package source is pushed to `main` (or `master`), the `pkgdown` workflow builds the site and deploys it to GitHub Pages. The workflow can also be started manually from the **Actions** tab using **Run workflow**.
+
+To preview the website locally before pushing:
+
+```r
+if (!requireNamespace("pkgdown", quietly = TRUE)) {
+  install.packages("pkgdown", repos = "https://cloud.r-project.org")
+}
+
+pkgdown::build_site()
 ```
 
 ## Local development and testing

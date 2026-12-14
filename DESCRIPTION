@@ -19,8 +19,10 @@ Imports:
     flexsurv,
     survival
 Suggests:
-    testthat (>= 3.0.0)
+    testthat (>= 3.0.0),
+    pkgdown
 Config/testthat/edition: 3
+Config/Needs/website: pkgdown
 NeedsCompilation: no
-URL: https://github.com/elflini/fssck
+URL: https://elflini.github.io/fssck/, https://github.com/elflini/fssck
 BugReports: https://github.com/elflini/fssck/issues

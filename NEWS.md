@@ -12,3 +12,4 @@ First public release of **fssck**.
 - `fssck_prediction` objects can be plotted directly; Kaplan-Meier survival and its confidence interval are displayed by default (`km = TRUE`).
 - Plot methods support fitted/extrapolated survival curves, model confidence limits, selected fssck knot locations, and the observed-data cutoff.
 - Includes `sim2_example`, an illustrative survival dataset with structural changes near 6 and 18 months.
+- Automated pkgdown documentation website at `https://elflini.github.io/fssck/` deployed with GitHub Actions.

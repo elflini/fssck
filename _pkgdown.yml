@@ -1,0 +1,28 @@
+url: https://elflini.github.io/fssck/
+
+template:
+  bootstrap: 5
+
+navbar:
+  structure:
+    left: [home, reference, news]
+    right: [github]
+  components:
+    github:
+      icon: fab fa-github
+      href: https://github.com/elflini/fssck
+      aria-label: GitHub repository
+
+reference:
+  - title: Structural-change-guided modelling
+    contents:
+      - scgks
+      - fssck
+  - title: Extrapolation, prediction, and plotting
+    contents:
+      - extrap
+      - predict.fssck_model
+      - plot.fssck_model
+  - title: Example data
+    contents:
+      - sim2_example
