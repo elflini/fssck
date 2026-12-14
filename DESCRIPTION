@@ -1,0 +1,26 @@
+Package: fssck
+Type: Package
+Title: Flexible Survival Extrapolation with Structural-Change-Guided Knots
+Version: 1.0
+Authors@R: person("Jin Hyun", "Nam", role = c("aut", "cre"), email = "jinhnam@korea.ac.kr")
+Description: Implements structural-change-guided knot selection for hazard-scale
+    Royston-Parmar flexible parametric survival models and a unified interface
+    for long-term survival extrapolation. Time and event variables are supplied
+    explicitly. Parametric models, conventional Royston-Parmar spline models,
+    and structural-change-guided spline models can be fitted individually or
+    together. Standardized prediction and plotting methods provide survival
+    extrapolations while retaining the underlying flexsurv model objects and
+    their model-fit information.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    changepoint,
+    flexsurv,
+    survival
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no
+URL: https://github.com/elflini/fssck
+BugReports: https://github.com/elflini/fssck/issues
